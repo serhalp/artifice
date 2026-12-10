@@ -201,8 +201,8 @@ importers:
         specifier: ^1.0.0
         version: 1.0.3(solid-js@1.9.20)
       '@solidjs/start':
-        specifier: 2.2.4
-        version: 2.2.4(@solidjs/router@1.0.3(solid-js@1.9.20))(solid-js@1.9.20)(supports-color@7.2.0)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))
+        specifier: 2.2.5
+        version: 2.2.5(@solidjs/router@1.0.3(solid-js@1.9.20))(solid-js@1.9.20)(supports-color@7.2.0)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))
       class-variance-authority:
         specifier: ^0.7.1
         version: 0.7.1
@@ -1445,8 +1445,8 @@ packages:
     peerDependencies:
       solid-js: ^1.8.6
 
-  '@solidjs/start@2.2.4':
-    resolution: {integrity: sha512-uLsxXggDyDJ7wxweYDCShW1jznMtlROQPfPTowqog8Uf38Jt7FI7//dEY8/iht5lb49f8d0Pj4kp85n10LMlZQ==}
+  '@solidjs/start@2.2.5':
+    resolution: {integrity: sha512-mkodJlIMY/IluvliHA2j/N1jK3OoDwl/2XDo4UVYKpsAE4aRIEWdG1urhNL7TR7oThgHbnNSkpCcVibFkeMLWQ==}
     engines: {node: '>=24'}
     peerDependencies:
       '@solidjs/router': '>=0.16.0 <2.0.0-0'
@@ -5206,7 +5206,7 @@ snapshots:
     dependencies:
       solid-js: 1.9.20
 
-  '@solidjs/start@2.2.4(@solidjs/router@1.0.3(solid-js@1.9.20))(solid-js@1.9.20)(supports-color@7.2.0)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))':
+  '@solidjs/start@2.2.5(@solidjs/router@1.0.3(solid-js@1.9.20))(solid-js@1.9.20)(supports-color@7.2.0)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@babel/core': 7.29.16(supports-color@7.2.0)
       '@babel/traverse': 7.29.16(supports-color@7.2.0)
