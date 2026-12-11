@@ -196,7 +196,7 @@ importers:
         version: 0.13.15(solid-js@1.9.20)
       '@netlify/blobs':
         specifier: ^11.0.0
-        version: 11.1.12(supports-color@7.2.0)
+        version: 11.1.13(supports-color@7.2.0)
       '@solidjs/router':
         specifier: ^1.0.0
         version: 1.0.3(solid-js@1.9.20)
@@ -226,11 +226,11 @@ importers:
         version: 1.0.7(tailwindcss@3.4.19(yaml@2.9.1))
       unstorage:
         specifier: 1.17.6
-        version: 1.17.6(@netlify/blobs@11.1.12(supports-color@7.2.0))
+        version: 1.17.6(@netlify/blobs@11.1.13(supports-color@7.2.0))
     devDependencies:
       '@netlify/vite-plugin':
         specifier: ^3.0.0
-        version: 3.2.0(@types/node@26.6.11)(bare-buffer@3.7.3)(supports-color@7.2.0)(unstorage@1.17.6(@netlify/blobs@11.1.12(supports-color@7.2.0)))(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))
+        version: 3.2.0(@types/node@26.6.11)(bare-buffer@3.7.3)(supports-color@7.2.0)(unstorage@1.17.6(@netlify/blobs@11.1.13(supports-color@7.2.0)))(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))
       autoprefixer:
         specifier: ^10.4.20
         version: 10.7.1(postcss@8.5.34)
@@ -879,6 +879,10 @@ packages:
     resolution: {integrity: sha512-ZWz93bFnawIlMgFE4+nid/NnNTB6/dYCgh6MIWZYjVU4+Em8UdLr30q5qpTWCeWNvueUGYk0gevGNhM1QSAvFQ==}
     engines: {node: '>=22.12.0'}
 
+  '@netlify/blobs@11.1.13':
+    resolution: {integrity: sha512-axYMxZHvQ6q1CytgTHKxKr9q1W0nCyH5DEDvtIuyPGwG6MHPOeVpcsIkisZn0Hb85Wl+ePsqTM683aCVr6UZOQ==}
+    engines: {node: '>=22.12.0'}
+
   '@netlify/cache@4.2.2':
     resolution: {integrity: sha512-465pszTiI4m5b+K92Akg3F2Bh59FQWWV5jPEOwDdwcWdsCRwWkYlzhFD5kJc9mFGj8snaQ0SShFEK+BVJxM3bw==}
     engines: {node: '>=22.12.0'}
@@ -894,6 +898,10 @@ packages:
 
   '@netlify/dev-utils@6.1.1':
     resolution: {integrity: sha512-5g634zUJnha3Iw+Jmu+P7s8TDrRLtNc0O8WslHx1FTXLYS2RmHdiBJK3Pj3JCepUcOR3dyLr4psXb2qWUXuRWQ==}
+    engines: {node: '>=22.12.0'}
+
+  '@netlify/dev-utils@6.1.2':
+    resolution: {integrity: sha512-xnUVPRs/hN8JF4/ZOUI1CtSVrGZVwz8+MCLuqJYqHM3+vcSqxlD9iX+tcDJPYB8Ly7t7Pu4h9mWt8XHJKzLebA==}
     engines: {node: '>=22.12.0'}
 
   '@netlify/dev@5.2.5':
@@ -939,8 +947,8 @@ packages:
     resolution: {integrity: sha512-u0IX6OE3ezwbfLjSVIvLpN+wSkMMoq8dXwKcI/EUSAEDMgQ7Rwy/MR47NsjgSKMTyFqmvseCzP0+dSM7J5gvjg==}
     engines: {node: '>=14.8.0'}
 
-  '@netlify/otel@7.0.9':
-    resolution: {integrity: sha512-woLrznx8rRqrjQu2V2BvK9pf9JbPjIj+685/FI/CuZfjZ8aIwIVJhsLPUgVnlAWq5aSBh3J6GH+vA5RjSZjW/g==}
+  '@netlify/otel@7.0.10':
+    resolution: {integrity: sha512-E7XkEj/lv9HNf/MGDi+W54D2w+zZHq+uBSg9PTeIxwPAe4ArD9tW+r24P+NgdnQLfSz5NH5uhRJTpULoEFQL1A==}
     engines: {node: '>=22.12.0'}
 
   '@netlify/redirect-matcher@0.8.0':
@@ -4601,7 +4609,15 @@ snapshots:
   '@netlify/blobs@11.1.12(supports-color@7.2.0)':
     dependencies:
       '@netlify/dev-utils': 6.1.1
-      '@netlify/otel': 7.0.9(supports-color@7.2.0)
+      '@netlify/otel': 7.0.10(supports-color@7.2.0)
+      '@netlify/runtime-utils': 3.1.0
+    transitivePeerDependencies:
+      - supports-color
+
+  '@netlify/blobs@11.1.13(supports-color@7.2.0)':
+    dependencies:
+      '@netlify/dev-utils': 6.1.2
+      '@netlify/otel': 7.0.10(supports-color@7.2.0)
       '@netlify/runtime-utils': 3.1.0
     transitivePeerDependencies:
       - supports-color
@@ -4651,7 +4667,22 @@ snapshots:
       parse-gitignore: 2.0.0
       semver: 7.8.6
 
-  '@netlify/dev@5.2.5(@types/node@26.6.11)(bare-buffer@3.7.3)(supports-color@7.2.0)(unstorage@1.17.6(@netlify/blobs@11.1.12(supports-color@7.2.0)))':
+  '@netlify/dev-utils@6.1.2':
+    dependencies:
+      '@napi-rs/keyring': 2.1.2
+      '@whatwg-node/server': 0.11.0
+      ansis: 4.5.0
+      atomically: 2.1.1
+      chokidar: 5.0.0
+      decache: 4.6.2
+      dettle: 1.0.5
+      dot-prop: 9.0.0
+      empathic: 2.1.0
+      env-paths: 3.0.0
+      parse-gitignore: 2.0.0
+      semver: 7.8.6
+
+  '@netlify/dev@5.2.5(@types/node@26.6.11)(bare-buffer@3.7.3)(supports-color@7.2.0)(unstorage@1.17.6(@netlify/blobs@11.1.13(supports-color@7.2.0)))':
     dependencies:
       '@netlify/ai': 1.0.4
       '@netlify/blobs': 11.1.12(supports-color@7.2.0)
@@ -4661,7 +4692,7 @@ snapshots:
       '@netlify/edge-functions-dev': 2.0.11
       '@netlify/functions-dev': 2.0.21(bare-buffer@3.7.3)(supports-color@7.2.0)
       '@netlify/headers': 3.0.7
-      '@netlify/images': 2.0.8(@types/node@26.6.11)(unstorage@1.17.6(@netlify/blobs@11.1.12(supports-color@7.2.0)))
+      '@netlify/images': 2.0.8(@types/node@26.6.11)(unstorage@1.17.6(@netlify/blobs@11.1.13(supports-color@7.2.0)))
       '@netlify/redirects': 4.1.5
       '@netlify/runtime': 5.0.17(supports-color@7.2.0)
       '@netlify/server-dev': 0.1.10
@@ -4749,16 +4780,16 @@ snapshots:
     dependencies:
       '@netlify/headers-parser': 10.1.1
 
-  '@netlify/images@2.0.8(@types/node@26.6.11)(unstorage@1.17.6(@netlify/blobs@11.1.12(supports-color@7.2.0)))':
+  '@netlify/images@2.0.8(@types/node@26.6.11)(unstorage@1.17.6(@netlify/blobs@11.1.13(supports-color@7.2.0)))':
     dependencies:
-      ipx: 4.1.0(@types/node@26.6.11)(unstorage@1.17.6(@netlify/blobs@11.1.12(supports-color@7.2.0)))
+      ipx: 4.1.0(@types/node@26.6.11)(unstorage@1.17.6(@netlify/blobs@11.1.13(supports-color@7.2.0)))
     transitivePeerDependencies:
       - '@types/node'
       - unstorage
 
   '@netlify/open-api@2.63.1': {}
 
-  '@netlify/otel@7.0.9(supports-color@7.2.0)':
+  '@netlify/otel@7.0.10(supports-color@7.2.0)':
     dependencies:
       '@opentelemetry/api': 1.9.1
       '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
@@ -4787,7 +4818,7 @@ snapshots:
 
   '@netlify/runtime@5.0.17(supports-color@7.2.0)':
     dependencies:
-      '@netlify/blobs': 11.1.12(supports-color@7.2.0)
+      '@netlify/blobs': 11.1.13(supports-color@7.2.0)
       '@netlify/cache': 4.2.2
       '@netlify/runtime-utils': 3.1.0
       '@netlify/types': 3.3.1
@@ -4816,10 +4847,10 @@ snapshots:
 
   '@netlify/types@3.3.1': {}
 
-  '@netlify/vite-plugin@3.2.0(@types/node@26.6.11)(bare-buffer@3.7.3)(supports-color@7.2.0)(unstorage@1.17.6(@netlify/blobs@11.1.12(supports-color@7.2.0)))(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))':
+  '@netlify/vite-plugin@3.2.0(@types/node@26.6.11)(bare-buffer@3.7.3)(supports-color@7.2.0)(unstorage@1.17.6(@netlify/blobs@11.1.13(supports-color@7.2.0)))(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
-      '@netlify/dev': 5.2.5(@types/node@26.6.11)(bare-buffer@3.7.3)(supports-color@7.2.0)(unstorage@1.17.6(@netlify/blobs@11.1.12(supports-color@7.2.0)))
-      '@netlify/dev-utils': 6.1.1
+      '@netlify/dev': 5.2.5(@types/node@26.6.11)(bare-buffer@3.7.3)(supports-color@7.2.0)(unstorage@1.17.6(@netlify/blobs@11.1.13(supports-color@7.2.0)))
+      '@netlify/dev-utils': 6.1.2
       dedent: 1.7.2
       vite: 8.4.2(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
@@ -6391,12 +6422,12 @@ snapshots:
       hasown: 2.0.4
       side-channel: 1.1.1
 
-  ipx@4.1.0(@types/node@26.6.11)(unstorage@1.17.6(@netlify/blobs@11.1.12(supports-color@7.2.0))):
+  ipx@4.1.0(@types/node@26.6.11)(unstorage@1.17.6(@netlify/blobs@11.1.13(supports-color@7.2.0))):
     dependencies:
       sharp: 0.35.6(@types/node@26.6.11)
       srvx: 1.0.8
     optionalDependencies:
-      unstorage: 1.17.6(@netlify/blobs@11.1.12(supports-color@7.2.0))
+      unstorage: 1.17.6(@netlify/blobs@11.1.13(supports-color@7.2.0))
     transitivePeerDependencies:
       - '@types/node'
 
@@ -7840,7 +7871,7 @@ snapshots:
     dependencies:
       normalize-path: 2.1.1
 
-  unstorage@1.17.6(@netlify/blobs@11.1.12(supports-color@7.2.0)):
+  unstorage@1.17.6(@netlify/blobs@11.1.13(supports-color@7.2.0)):
     dependencies:
       anymatch: 3.1.3
       chokidar: 5.0.0
@@ -7851,7 +7882,7 @@ snapshots:
       ofetch: 1.5.1
       ufo: 1.6.4
     optionalDependencies:
-      '@netlify/blobs': 11.1.12(supports-color@7.2.0)
+      '@netlify/blobs': 11.1.13(supports-color@7.2.0)
 
   update-browserslist-db@1.4.0(browserslist@4.29.6):
     dependencies:
