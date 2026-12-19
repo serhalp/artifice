@@ -213,8 +213,8 @@ importers:
         specifier: ^10.0.0
         version: 10.4.0
       solid-icons:
-        specifier: ~1.2.0
-        version: 1.2.0(solid-js@1.9.21)
+        specifier: ~2.0.0
+        version: 2.0.0(solid-js@1.9.21)
       solid-js:
         specifier: ^1.9.14
         version: 1.9.21
@@ -3523,10 +3523,10 @@ packages:
     resolution: {integrity: sha512-j7WyPdf0CJoutMzMoPLF/bVXHtKZIT9Rb4eGeEbWw8X2t5oirjPgpL+OpaENZrILYaXqYwnVH+qgUwVbl+pUJQ==}
     engines: {node: '>= 18'}
 
-  solid-icons@1.2.0:
-    resolution: {integrity: sha512-yjQxWQMi9l19P5Af9vjsvalTMDFPDL4XD6etrUdNxNVhFp1bMYF0SFwUa5VYDfJ7u0SF3Qkz/F7BZxqcLUwklw==}
+  solid-icons@2.0.0:
+    resolution: {integrity: sha512-18EVoC5hM3aC9FJ/5H+3DTymRNiRjpMYbbdgok4G+L3/aWTyWZ4IoKcOfF3Um4v0I0CdnlI2t4lP8hqU6ENS+Q==}
     peerDependencies:
-      solid-js: '*'
+      solid-js: '>=1.7.0 || ^2.0.0'
 
   solid-js@1.9.21:
     resolution: {integrity: sha512-KN9H1aPHJHJG3si1y1PUJVohSellzJ2U2ls7HyfaRgYhBuVcXt7djyrLrEShDERfF1V0KfRvNa/QoMowawQbVQ==}
@@ -7502,7 +7502,7 @@ snapshots:
 
   smol-toml@1.9.1: {}
 
-  solid-icons@1.2.0(solid-js@1.9.21):
+  solid-icons@2.0.0(solid-js@1.9.21):
     dependencies:
       solid-js: 1.9.21
 
