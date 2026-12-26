@@ -189,8 +189,8 @@ importers:
         specifier: ^1.0.0
         version: 1.25.0(zod@4.6.7)
       '@google/genai':
-        specifier: ^2.0.0
-        version: 2.32.0(supports-color@7.2.0)
+        specifier: ^3.0.0
+        version: 3.12.0(supports-color@7.2.0)
       '@kobalte/core':
         specifier: ^0.13.7
         version: 0.13.15(solid-js@1.9.21)
@@ -557,9 +557,9 @@ packages:
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
 
-  '@google/genai@2.32.0':
-    resolution: {integrity: sha512-60c79uXpR0a47bmGqDxbXEBuQUalNmwo5mx5kqb91jIW4FoqpsLSt86DeVhRhtH5+s/16Wqxt3sXzFQn2U1OHQ==}
-    engines: {node: '>=20.0.0'}
+  '@google/genai@3.12.0':
+    resolution: {integrity: sha512-q3R6b2ROsL2NBT+JJkYwGdLPgrdozU9JX7qZXBfjwKWX6M6+zLI7P37etxrbR9EIHOo9UR0+kVyrIrPUq/virg==}
+    engines: {node: '>=22.0.0'}
     peerDependencies:
       '@modelcontextprotocol/sdk': ^1.25.2
     peerDependenciesMeta:
@@ -4350,7 +4350,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.13': {}
 
-  '@google/genai@2.32.0(supports-color@7.2.0)':
+  '@google/genai@3.12.0(supports-color@7.2.0)':
     dependencies:
       google-auth-library: 10.9.1(supports-color@7.2.0)
       p-retry: 4.6.2
